@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Magic - Coldplay</title>
+  <style>
+    body {
+      background-color: #000;
+      color: white;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin: 0;
+      padding: 0;
+    }
+
+    .album-container {
+      margin-top: 50px;
+    }
+
+    .album-cover img {
+      width: 300px;
+      border-radius: 10px;
+    }
+
+    .song-info {
+      margin-top: 20px;
+    }
+
+    .song-info h2 {
+      font-size: 24px;
+      margin: 5px;
+    }
+
+    .song-info p {
+      color: #ccc;
+      margin: 0;
+    }
+
+    .progress-bar {
+      width: 80%;
+      height: 5px;
+      background-color: #333;
+      margin: 20px auto;
+      border-radius: 5px;
+      position: relative;
+    }
+
+    .progress {
+      width: 10%;
+      height: 100%;
+      background-color: #1DB954;
+      border-radius: 5px;
+    }
+
+    .controls {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-top: 20px;
+    }
+
+    .controls button {
+      background: none;
+      border: none;
+      color: white;
+      font-size: 24px;
+      margin: 0 15px;
+      cursor: pointer;
+    }
+
+    .controls button:hover {
+      color: #1DB954;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="album-container">
+    <div class="album-cover">
+      <img src="playlist ap.png" alt="Magic - Coldplay Album Cover">
+    </div>
+
+    <div class="song-info">
+      <h2>Magic</h2>
+      <p>Coldplay</p>
+    </div>
+
+    <div class="progress-bar">
+      <div class="progress"></div>
+    </div>
+
+    <div class="controls">
+      <button>&#9198;</button>  <!-- Previous -->
+      <button>&#10073;&#10073;</button> <!-- Pause -->
+      <button>&#9197;</button>  <!-- Next -->
+    </div>
+  </div>
+
+</body>
+</html>
